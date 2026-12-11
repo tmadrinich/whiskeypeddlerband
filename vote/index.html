@@ -4,107 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Song Vote — Whiskey Peddler</title>
-  <!-- Band-only page: keep it out of search results and off the nav and sitemap. -->
+  <!-- The song vote moved to the members site. Old links forward there. -->
   <meta name="robots" content="noindex, nofollow" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&display=swap" />
-  <link rel="stylesheet" href="../css/style.css" />
-  <link rel="icon" type="image/png" href="../assets/favicon-64.png" />
-  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="canonical" href="https://members.whiskeypeddlerband.com/#/songs" />
+  <meta http-equiv="refresh" content="0; url=https://members.whiskeypeddlerband.com/#/songs" />
+  <script>location.replace('https://members.whiskeypeddlerband.com/#/songs');</script>
 </head>
-<body>
-
-  <div id="site-header"></div>
-
-  <main class="page-section vote-page">
-    <h1 class="page-title">Song <span class="accent">Vote</span></h1>
-    <p class="page-subtitle">Pick the songs for next year's set. <span id="vote-budget-text">30</span> votes per genre. Tap a song to vote, tap again to take it back. Songs with <span id="vote-cutoff-text">4</span>+ votes make the cut.</p>
-
-    <p class="vote-status" id="vote-status" role="status" aria-live="polite">Loading songs…</p>
-
-    <!-- Step 1: who's voting -->
-    <section id="vote-who" class="vote-who" hidden>
-      <h2 class="section-heading">Who's Voting?</h2>
-      <div class="vote-names" id="vote-names"></div>
-    </section>
-
-    <!-- Step 2: vote -->
-    <section id="vote-main" hidden>
-      <div class="vote-bar">
-        <p class="vote-me">Voting as <strong id="vote-me-name" class="accent"></strong>
-          <button type="button" class="vote-link" id="vote-switch">Switch</button></p>
-        <div class="vote-left">
-          <span><b id="left-rock">30</b> Rock left</span>
-          <span><b id="left-country">30</b> Country left</span>
-        </div>
-      </div>
-
-      <div class="song-filter vote-tabs" role="group" aria-label="View">
-        <button type="button" class="filter-btn" data-tab="rock" aria-pressed="true">Rock</button>
-        <button type="button" class="filter-btn" data-tab="country" aria-pressed="false">Country</button>
-        <button type="button" class="filter-btn" data-tab="results" aria-pressed="false">Results</button>
-      </div>
-
-      <div id="vote-pane">
-        <div class="song-search vote-search">
-          <input type="search" id="vote-search" placeholder="Search songs or artists" aria-label="Search songs or artists" autocomplete="off" />
-        </div>
-        <label class="vote-check"><input type="checkbox" id="vote-mine" /> Show only my votes</label>
-        <div id="vote-new-wrap" hidden>
-          <h3 class="vote-subhead">Just Added</h3>
-          <ul class="vote-list" id="vote-new"></ul>
-        </div>
-        <h3 class="vote-subhead" id="vote-all-head">All Songs</h3>
-        <ul class="vote-list" id="vote-list"></ul>
-        <p class="song-empty" id="vote-empty" hidden>No songs match.</p>
-
-        <form class="vote-add booking-form" id="vote-add" novalidate>
-          <h2 class="section-heading">Add a Song</h2>
-          <div class="form-field">
-            <label for="add-title">Song</label>
-            <input id="add-title" name="title" maxlength="120" required autocomplete="off" />
-          </div>
-          <div class="form-field">
-            <label for="add-artist">Artist <span class="optional">(optional)</span></label>
-            <input id="add-artist" name="artist" maxlength="120" autocomplete="off" />
-          </div>
-          <div class="form-field">
-            <label for="add-genre">Genre</label>
-            <select id="add-genre" name="genre">
-              <option value="rock">Rock</option>
-              <option value="country">Country</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <label for="add-note">Note <span class="optional">(optional, e.g. "rock it up")</span></label>
-            <input id="add-note" name="note" maxlength="200" autocomplete="off" />
-          </div>
-          <label class="vote-check"><input type="checkbox" id="add-vote" checked /> Use one of my votes on it</label>
-          <button type="submit" class="hero-btn">Add Song</button>
-          <p class="vote-form-msg" id="add-msg" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-
-      <div id="results-pane" hidden>
-        <div class="vote-results">
-          <div>
-            <h2 class="section-heading">Rock</h2>
-            <ol class="result-list" id="results-rock"></ol>
-          </div>
-          <div>
-            <h2 class="section-heading">Country</h2>
-            <ol class="result-list" id="results-country"></ol>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <div id="site-footer"></div>
-
-  <script>window.SITE_BASE = "../";</script>
-  <script src="../js/main.js"></script>
-  <script src="../js/vote.js"></script>
+<body style="background:#000;color:#fff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;padding:2rem">
+  <p>The song vote moved to the <a href="https://members.whiskeypeddlerband.com/#/songs" style="color:#F1D09D">members site</a>.</p>
 </body>
 </html>

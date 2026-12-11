@@ -82,3 +82,7 @@ insert into public.wpb_voters (name, sort) values
   ('Matt', 1), ('Nate', 2), ('Trystin', 3), ('Taylor', 4), ('Kory', 5),
   ('Amber', 6), ('Emily', 7), ('Marti', 8), ('Audrey', 9)
 on conflict do nothing;
+
+-- Dec 2026: the vote moved to the members site (members Supabase project,
+-- tables vote_songs / votes / vote_settings, tied to logins). These wpb_ tables
+-- are kept read-only as the record of the first round.
