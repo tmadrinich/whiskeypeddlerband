@@ -53,6 +53,8 @@ end $$;
 drop trigger if exists wpb_votes_budget on public.wpb_votes;
 create trigger wpb_votes_budget before insert on public.wpb_votes
   for each row execute function public.wpb_check_vote();
+-- Trigger-only: not callable through the API.
+revoke execute on function public.wpb_check_vote() from public, anon, authenticated;
 
 -- Row level security: anyone with the page can read, vote, unvote and add songs.
 alter table public.wpb_voters enable row level security;
