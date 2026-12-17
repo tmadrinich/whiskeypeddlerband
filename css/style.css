@@ -1445,6 +1445,22 @@ img {
   margin-bottom: 0;
 }
 
+/* Home: three reviews across on desktop */
+.home-proof .review-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Odd review out spans the full row */
+.review-card.review-wide {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 900px) {
+  .home-proof .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 700px) {
   .stats-strip {
     grid-template-columns: 1fr 1fr;
